@@ -1,0 +1,109 @@
+PROJECT TITLE:
+Student Result Management System
+
+OBJECTIVE:
+Enhance the existing Student Result Management System by redesigning its user interface to provide a professional, modern, responsive, and user-friendly experience similar to the attached reference image. Preserve all existing backend functionality and database operations.
+
+TECHNOLOGY STACK:
+- Frontend: HTML5, CSS3, JavaScript
+- Backend: Python Flask
+- Database: SQLite
+
+FUNCTIONAL REQUIREMENTS:
+
+1. Dashboard
+Develop a professional academic dashboard containing:
+- Registrar/College header
+- Total Students
+- Passed Students
+- Students Requiring Review
+- Average Percentage
+- Top Performing Student
+- Student Records section
+- Search functionality
+- Add Student button
+
+2. Student Management
+Implement complete CRUD functionality:
+- Add student records
+- View student records
+- Edit student information and marks
+- Delete student records with confirmation
+- Search by Student Name or Roll Number
+- Prevent duplicate Roll Numbers
+
+3. Academic Information
+Store marks for:
+- Python
+- Advance Java
+- Operating System
+- OST
+- ES
+- OS Lab
+- Advance Java Lab
+- English
+
+4. Result Processing
+Automatically calculate:
+- Total Marks
+- Percentage
+- Grade
+- Pass/Fail Status
+
+Maximum marks: 500.
+
+A student will be considered PASS only when they obtain at least 40 marks in every subject.
+
+5. Grading Criteria
+- 90–100: A+
+- 80–89: A
+- 70–79: B+
+- 60–69: B
+- 50–59: C
+- 40–49: D
+- Below 40: F
+
+6. Validation
+Implement proper validation to:
+- Accept marks only between 0 and 100
+- Require all mandatory fields
+- Prevent duplicate Roll Numbers
+- Display clear and user-friendly error messages
+
+7. Result Details
+Create a dedicated result-details page displaying:
+- Student Information
+- Subject-wise Marks
+- Total Marks
+- Percentage
+- Grade
+- Pass/Fail Status
+- Print Result option
+
+USER INTERFACE REQUIREMENTS:
+
+Design the interface according to the attached reference image with:
+- Professional academic/administrative appearance
+- Dark navy sidebar navigation
+- Clean white content area
+- Modern dashboard cards
+- Consistent spacing and typography
+- Rounded cards and buttons
+- Clear Pass/Fail status indicators
+- Responsive layout for mobile, tablet, and desktop
+- Simple and intuitive navigation
+
+IMPLEMENTATION REQUIREMENTS:
+
+- Maintain the existing Flask architecture.
+- Keep SQLite properly integrated.
+- Do not remove or break existing functionality.
+- Preserve existing student data.
+- Ensure all navigation links and buttons work correctly.
+- Test Add, Edit, Delete, Search, Calculation, and Print functionality.
+- Identify and fix any existing errors.
+- Keep the code clean, well-structured, and easy to understand for a BCA college assignment and viva.
+- Use reusable templates, organized CSS, and maintainable JavaScript where appropriate.
+
+FINAL REQUIREMENT:
+After completing the modifications, run and test the complete application. Verify that all features function correctly and that the final UI closely follows the attached reference design while remaining original, professional, and responsive.
